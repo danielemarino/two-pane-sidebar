@@ -1,0 +1,22 @@
+{
+  "manifest_version": 2,
+  "name": "__MSG_name__",
+  "description": "__MSG_description__",
+  "default_locale": "en",
+  "homepage_url": "https://github.com/danielemarino/two-pane-sidebar",
+  "version": "0.9.0",
+  "browser_specific_settings": {
+    "gecko": { "id": "barra-due-pannelli@dm.net", "strict_min_version": "162.0" }
+  },
+  "background": { "scripts": ["background.js"] },
+  "experiment_apis": {
+    "duePannelli": {
+      "schema": "api/schema.json",
+      "parent": {
+        "scopes": ["addon_parent"],
+        "paths": [["duePannelli"]],
+        "script": "api/api.js"
+      }
+    }
+  }
+}

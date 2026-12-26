@@ -1,0 +1,8 @@
+{
+  "name": {
+    "message": "Two-Pane Sidebar"
+  },
+  "description": {
+    "message": "Accounts on top, folders of the selected account below, with account groups and a unified Inbox for each group."
+  }
+}
